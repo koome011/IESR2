@@ -1,0 +1,380 @@
+2026-05-08 08:58:39,102 - INFO - Starting IESR Application Automation
+2026-05-08 08:58:54,492 - INFO - Successfully on Applicant Dashboard
+2026-05-08 09:00:29,685 - INFO - Starting IESR Application Automation
+2026-05-08 09:00:38,221 - INFO - Successfully on Applicant Dashboard
+2026-05-08 09:30:42,912 - INFO - Starting IESR Application Automation
+2026-05-08 09:30:52,933 - INFO - Successfully on Applicant Dashboard
+2026-05-08 09:31:34,276 - ERROR - Error: Message: element click intercepted: Element <button type="button" id="nextBtn" class="btn btn-primary" onclick="nextStep()" style="display: inline-block;">...</button> is not clickable at point (1457, 758). Other element would receive the click: <footer b-1flpoxomvq="" class="main-footer" style="position: fixed;z-index: 20000;bottom: 0px;width: 100%;">...</footer>
+  (Session info: chrome=147.0.7727.139)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff68160a8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff68160a950+14eb0]
+	chromedriver!(No symbol) [0x7ff68137d6ed]
+	chromedriver!(No symbol) [0x7ff6813df245]
+	chromedriver!(No symbol) [0x7ff6813dc95a]
+	chromedriver!(No symbol) [0x7ff6813d97e5]
+	chromedriver!(No symbol) [0x7ff6813d8697]
+	chromedriver!(No symbol) [0x7ff6813cb1c6]
+	chromedriver!(No symbol) [0x7ff68140002a]
+	chromedriver!(No symbol) [0x7ff6813caa46]
+	chromedriver!(No symbol) [0x7ff68142483b]
+	chromedriver!(No symbol) [0x7ff6813c90e8]
+	chromedriver!(No symbol) [0x7ff6813c9fc3]
+	chromedriver!GetHandleVerifier [0x7ff681920149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff68191a715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff68193c012+346572]
+	chromedriver!GetHandleVerifier [0x7ff681627cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff68163087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff6816140e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff681614296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff6815f8737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffb02f7e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffb0512c3fc+2c]
+
+2026-05-08 09:32:52,612 - INFO - Starting IESR Application Automation
+2026-05-08 09:33:01,240 - INFO - Successfully on Applicant Dashboard
+2026-05-08 09:33:42,753 - ERROR - Error: Message: element click intercepted: Element <button type="button" id="nextBtn" class="btn btn-primary" onclick="nextStep()" style="display: inline-block;">...</button> is not clickable at point (1457, 758). Other element would receive the click: <footer b-1flpoxomvq="" class="main-footer" style="position: fixed;z-index: 20000;bottom: 0px;width: 100%;">...</footer>
+  (Session info: chrome=147.0.7727.139)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff68160a8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff68160a950+14eb0]
+	chromedriver!(No symbol) [0x7ff68137d6ed]
+	chromedriver!(No symbol) [0x7ff6813df245]
+	chromedriver!(No symbol) [0x7ff6813dc95a]
+	chromedriver!(No symbol) [0x7ff6813d97e5]
+	chromedriver!(No symbol) [0x7ff6813d8697]
+	chromedriver!(No symbol) [0x7ff6813cb1c6]
+	chromedriver!(No symbol) [0x7ff68140002a]
+	chromedriver!(No symbol) [0x7ff6813caa46]
+	chromedriver!(No symbol) [0x7ff68142483b]
+	chromedriver!(No symbol) [0x7ff6813c90e8]
+	chromedriver!(No symbol) [0x7ff6813c9fc3]
+	chromedriver!GetHandleVerifier [0x7ff681920149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff68191a715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff68193c012+346572]
+	chromedriver!GetHandleVerifier [0x7ff681627cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff68163087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff6816140e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff681614296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff6815f8737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffb02f7e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffb0512c3fc+2c]
+
+2026-05-08 09:35:58,135 - INFO - Starting IESR Application Automation
+2026-05-08 09:36:08,836 - INFO - Successfully on Applicant Dashboard
+2026-05-08 09:36:50,433 - ERROR - Error: Message: element click intercepted: Element <button type="button" id="nextBtn" class="btn btn-primary" onclick="nextStep()" style="display: inline-block;">...</button> is not clickable at point (1457, 758). Other element would receive the click: <footer b-1flpoxomvq="" class="main-footer" style="position: fixed;z-index: 20000;bottom: 0px;width: 100%;">...</footer>
+  (Session info: chrome=147.0.7727.139)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff68160a8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff68160a950+14eb0]
+	chromedriver!(No symbol) [0x7ff68137d6ed]
+	chromedriver!(No symbol) [0x7ff6813df245]
+	chromedriver!(No symbol) [0x7ff6813dc95a]
+	chromedriver!(No symbol) [0x7ff6813d97e5]
+	chromedriver!(No symbol) [0x7ff6813d8697]
+	chromedriver!(No symbol) [0x7ff6813cb1c6]
+	chromedriver!(No symbol) [0x7ff68140002a]
+	chromedriver!(No symbol) [0x7ff6813caa46]
+	chromedriver!(No symbol) [0x7ff68142483b]
+	chromedriver!(No symbol) [0x7ff6813c90e8]
+	chromedriver!(No symbol) [0x7ff6813c9fc3]
+	chromedriver!GetHandleVerifier [0x7ff681920149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff68191a715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff68193c012+346572]
+	chromedriver!GetHandleVerifier [0x7ff681627cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff68163087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff6816140e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff681614296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff6815f8737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffb02f7e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffb0512c3fc+2c]
+
+2026-05-08 09:38:33,448 - INFO - Starting IESR Application Automation
+2026-05-08 09:38:44,370 - INFO - Successfully on Applicant Dashboard
+2026-05-08 09:39:51,476 - ERROR - Error: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff68160a8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff68160a950+14eb0]
+	chromedriver!(No symbol) [0x7ff68137d6ed]
+	chromedriver!(No symbol) [0x7ff6813d6cfe]
+	chromedriver!(No symbol) [0x7ff6813d700c]
+	chromedriver!(No symbol) [0x7ff681427cb7]
+	chromedriver!(No symbol) [0x7ff68142483b]
+	chromedriver!(No symbol) [0x7ff6813c90e8]
+	chromedriver!(No symbol) [0x7ff6813c9fc3]
+	chromedriver!GetHandleVerifier [0x7ff681920149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff68191a715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff68193c012+346572]
+	chromedriver!GetHandleVerifier [0x7ff681627cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff68163087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff6816140e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff681614296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff6815f8737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffb02f7e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffb0512c3fc+2c]
+
+2026-05-08 09:45:48,366 - INFO - Starting IESR Application Automation
+2026-05-08 09:46:02,068 - INFO - Successfully on Applicant Dashboard
+2026-05-08 09:47:09,651 - ERROR - Error: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff68160a8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff68160a950+14eb0]
+	chromedriver!(No symbol) [0x7ff68137d6ed]
+	chromedriver!(No symbol) [0x7ff6813d6cfe]
+	chromedriver!(No symbol) [0x7ff6813d700c]
+	chromedriver!(No symbol) [0x7ff681427cb7]
+	chromedriver!(No symbol) [0x7ff68142483b]
+	chromedriver!(No symbol) [0x7ff6813c90e8]
+	chromedriver!(No symbol) [0x7ff6813c9fc3]
+	chromedriver!GetHandleVerifier [0x7ff681920149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff68191a715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff68193c012+346572]
+	chromedriver!GetHandleVerifier [0x7ff681627cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff68163087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff6816140e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff681614296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff6815f8737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffb02f7e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffb0512c3fc+2c]
+
+2026-05-08 09:50:52,669 - INFO - Starting IESR Application Automation
+2026-05-08 09:51:04,079 - INFO - Successfully on Applicant Dashboard
+2026-05-08 09:52:12,940 - ERROR - Error: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff68160a8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff68160a950+14eb0]
+	chromedriver!(No symbol) [0x7ff68137d6ed]
+	chromedriver!(No symbol) [0x7ff6813d6cfe]
+	chromedriver!(No symbol) [0x7ff6813d700c]
+	chromedriver!(No symbol) [0x7ff681427cb7]
+	chromedriver!(No symbol) [0x7ff68142483b]
+	chromedriver!(No symbol) [0x7ff6813c90e8]
+	chromedriver!(No symbol) [0x7ff6813c9fc3]
+	chromedriver!GetHandleVerifier [0x7ff681920149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff68191a715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff68193c012+346572]
+	chromedriver!GetHandleVerifier [0x7ff681627cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff68163087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff6816140e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff681614296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff6815f8737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffb02f7e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffb0512c3fc+2c]
+
+2026-05-08 09:59:52,796 - INFO - Starting IESR Application Automation
+2026-05-08 10:00:02,471 - INFO - Successfully on Applicant Dashboard
+2026-05-08 10:01:11,517 - ERROR - Error: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff68160a8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff68160a950+14eb0]
+	chromedriver!(No symbol) [0x7ff68137d6ed]
+	chromedriver!(No symbol) [0x7ff6813d6cfe]
+	chromedriver!(No symbol) [0x7ff6813d700c]
+	chromedriver!(No symbol) [0x7ff681427cb7]
+	chromedriver!(No symbol) [0x7ff68142483b]
+	chromedriver!(No symbol) [0x7ff6813c90e8]
+	chromedriver!(No symbol) [0x7ff6813c9fc3]
+	chromedriver!GetHandleVerifier [0x7ff681920149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff68191a715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff68193c012+346572]
+	chromedriver!GetHandleVerifier [0x7ff681627cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff68163087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff6816140e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff681614296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff6815f8737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffb02f7e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffb0512c3fc+2c]
+
+2026-05-08 10:02:37,358 - INFO - Starting IESR Application Automation
+2026-05-08 10:02:45,314 - INFO - Successfully on Applicant Dashboard
+2026-05-08 10:03:54,120 - ERROR - Error: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff68160a8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff68160a950+14eb0]
+	chromedriver!(No symbol) [0x7ff68137d6ed]
+	chromedriver!(No symbol) [0x7ff6813d6cfe]
+	chromedriver!(No symbol) [0x7ff6813d700c]
+	chromedriver!(No symbol) [0x7ff681427cb7]
+	chromedriver!(No symbol) [0x7ff68142483b]
+	chromedriver!(No symbol) [0x7ff6813c90e8]
+	chromedriver!(No symbol) [0x7ff6813c9fc3]
+	chromedriver!GetHandleVerifier [0x7ff681920149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff68191a715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff68193c012+346572]
+	chromedriver!GetHandleVerifier [0x7ff681627cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff68163087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff6816140e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff681614296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff6815f8737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffb02f7e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffb0512c3fc+2c]
+
+2026-05-08 10:07:01,107 - INFO - Starting IESR Application Automation
+2026-05-08 10:07:09,442 - INFO - Successfully on Applicant Dashboard
+2026-05-08 10:08:18,108 - ERROR - Error: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff68160a8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff68160a950+14eb0]
+	chromedriver!(No symbol) [0x7ff68137d6ed]
+	chromedriver!(No symbol) [0x7ff6813d6cfe]
+	chromedriver!(No symbol) [0x7ff6813d700c]
+	chromedriver!(No symbol) [0x7ff681427cb7]
+	chromedriver!(No symbol) [0x7ff68142483b]
+	chromedriver!(No symbol) [0x7ff6813c90e8]
+	chromedriver!(No symbol) [0x7ff6813c9fc3]
+	chromedriver!GetHandleVerifier [0x7ff681920149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff68191a715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff68193c012+346572]
+	chromedriver!GetHandleVerifier [0x7ff681627cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff68163087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff6816140e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff681614296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff6815f8737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffb02f7e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffb0512c3fc+2c]
+
+2026-05-08 10:15:08,269 - INFO - Starting IESR Application Automation
+2026-05-08 10:15:20,384 - INFO - Successfully on Applicant Dashboard
+2026-05-08 10:17:27,617 - ERROR - Error: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff68160a8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff68160a950+14eb0]
+	chromedriver!(No symbol) [0x7ff68137d6ed]
+	chromedriver!(No symbol) [0x7ff6813d6cfe]
+	chromedriver!(No symbol) [0x7ff6813d700c]
+	chromedriver!(No symbol) [0x7ff681427cb7]
+	chromedriver!(No symbol) [0x7ff68142483b]
+	chromedriver!(No symbol) [0x7ff6813c90e8]
+	chromedriver!(No symbol) [0x7ff6813c9fc3]
+	chromedriver!GetHandleVerifier [0x7ff681920149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff68191a715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff68193c012+346572]
+	chromedriver!GetHandleVerifier [0x7ff681627cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff68163087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff6816140e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff681614296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff6815f8737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffb02f7e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffb0512c3fc+2c]
+
+2026-05-08 10:23:57,493 - INFO - 🚀 Starting IESR Application Automation
+2026-05-08 10:25:13,347 - ERROR - ❌ Error: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff68160a8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff68160a950+14eb0]
+	chromedriver!(No symbol) [0x7ff68137d6ed]
+	chromedriver!(No symbol) [0x7ff6813d6cfe]
+	chromedriver!(No symbol) [0x7ff6813d700c]
+	chromedriver!(No symbol) [0x7ff681427cb7]
+	chromedriver!(No symbol) [0x7ff68142483b]
+	chromedriver!(No symbol) [0x7ff6813c90e8]
+	chromedriver!(No symbol) [0x7ff6813c9fc3]
+	chromedriver!GetHandleVerifier [0x7ff681920149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff68191a715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff68193c012+346572]
+	chromedriver!GetHandleVerifier [0x7ff681627cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff68163087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff6816140e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff681614296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff6815f8737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffb02f7e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffb0512c3fc+2c]
+
+2026-05-08 10:26:00,188 - INFO - 🚀 Starting IESR Application Automation
+2026-05-08 10:27:35,070 - ERROR - ❌ Error: Message: 
+
+2026-05-08 10:30:12,913 - INFO - 🚀 Starting IESR Application Automation
+2026-05-08 10:31:43,775 - ERROR - ❌ Error: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff68160a8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff68160a950+14eb0]
+	chromedriver!(No symbol) [0x7ff68137d6ed]
+	chromedriver!(No symbol) [0x7ff6813d6cfe]
+	chromedriver!(No symbol) [0x7ff6813d700c]
+	chromedriver!(No symbol) [0x7ff681427cb7]
+	chromedriver!(No symbol) [0x7ff68142483b]
+	chromedriver!(No symbol) [0x7ff6813c90e8]
+	chromedriver!(No symbol) [0x7ff6813c9fc3]
+	chromedriver!GetHandleVerifier [0x7ff681920149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff68191a715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff68193c012+346572]
+	chromedriver!GetHandleVerifier [0x7ff681627cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff68163087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff6816140e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff681614296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff6815f8737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffb02f7e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffb0512c3fc+2c]
+
+2026-05-08 10:32:05,055 - INFO - 🚀 Starting IESR Application Automation
+2026-05-08 10:34:44,205 - INFO - 🚀 Starting IESR Application Automation
+2026-05-08 10:35:32,249 - ERROR - ❌ Error: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff68160a8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff68160a950+14eb0]
+	chromedriver!(No symbol) [0x7ff68137d6ed]
+	chromedriver!(No symbol) [0x7ff6813d6cfe]
+	chromedriver!(No symbol) [0x7ff6813d700c]
+	chromedriver!(No symbol) [0x7ff681427cb7]
+	chromedriver!(No symbol) [0x7ff68142483b]
+	chromedriver!(No symbol) [0x7ff6813c90e8]
+	chromedriver!(No symbol) [0x7ff6813c9fc3]
+	chromedriver!GetHandleVerifier [0x7ff681920149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff68191a715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff68193c012+346572]
+	chromedriver!GetHandleVerifier [0x7ff681627cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff68163087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff6816140e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff681614296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff6815f8737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffb02f7e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffb0512c3fc+2c]
+
+2026-05-08 10:35:42,593 - INFO - 🚀 Starting IESR Application Automation
+2026-05-08 10:36:28,913 - ERROR - ❌ Error: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff68160a8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff68160a950+14eb0]
+	chromedriver!(No symbol) [0x7ff68137d6ed]
+	chromedriver!(No symbol) [0x7ff6813d6cfe]
+	chromedriver!(No symbol) [0x7ff6813d700c]
+	chromedriver!(No symbol) [0x7ff681427cb7]
+	chromedriver!(No symbol) [0x7ff68142483b]
+	chromedriver!(No symbol) [0x7ff6813c90e8]
+	chromedriver!(No symbol) [0x7ff6813c9fc3]
+	chromedriver!GetHandleVerifier [0x7ff681920149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff68191a715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff68193c012+346572]
+	chromedriver!GetHandleVerifier [0x7ff681627cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff68163087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff6816140e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff681614296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff6815f8737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffb02f7e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffb0512c3fc+2c]
+
+2026-05-08 10:45:29,070 - INFO - 🚀 Starting IESR Application Automation
+2026-05-08 10:45:41,247 - INFO - ✅ On Applicant Dashboard
+2026-05-08 10:45:57,234 - ERROR - ❌ Error: Message: 
+
+2026-05-08 10:47:29,859 - INFO - 🚀 Starting IESR Application Automation
+2026-05-08 10:47:41,814 - INFO - ✅ On Applicant Dashboard
+2026-05-08 10:47:57,218 - ERROR - ❌ Error: name 'By' is not defined
+2026-05-08 10:49:17,745 - INFO - 🚀 Starting IESR Application Automation
+2026-05-08 10:49:29,828 - INFO - ✅ On Applicant Dashboard
+2026-05-08 10:50:09,285 - ERROR - ❌ Error: Message: 
+
+2026-05-08 10:54:24,236 - INFO - 🚀 Starting IESR Application Automation
+2026-05-08 10:54:36,185 - INFO - ✅ On Applicant Dashboard
+2026-05-08 10:55:15,333 - ERROR - ❌ Error: Message: 
+
+2026-05-08 10:59:12,298 - INFO - 🚀 Starting IESR Application Automation
+2026-05-08 10:59:21,272 - INFO - ✅ On Applicant Dashboard
+2026-05-08 11:14:02,385 - INFO - 🚀 Starting IESR Application Automation
+2026-05-08 11:14:17,910 - INFO - ✅ On Applicant Dashboard
+2026-05-08 11:17:14,341 - INFO - 🚀 Starting IESR Application Automation
+2026-05-08 11:17:28,578 - INFO - ✅ On Applicant Dashboard
+2026-05-08 11:25:48,924 - INFO - 🚀 Starting IESR Application Automation
+2026-05-08 11:26:01,718 - INFO - ✅ On Applicant Dashboard
+2026-05-08 11:31:35,481 - INFO - 🚀 Starting IESR Application Automation
+2026-05-08 11:31:47,759 - INFO - ✅ On Applicant Dashboard

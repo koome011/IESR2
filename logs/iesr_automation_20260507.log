@@ -1,0 +1,234 @@
+2026-05-07 11:22:24,493 - INFO - Attempting to login...
+2026-05-07 11:23:01,018 - INFO - Browser closed.
+2026-05-07 11:23:35,671 - INFO - Attempting to login...
+2026-05-07 11:24:00,490 - INFO - Browser closed.
+2026-05-07 11:24:43,480 - INFO - Attempting to login...
+2026-05-07 11:25:08,539 - INFO - Browser closed.
+2026-05-07 11:26:31,945 - INFO - IESR Portal Automation Started
+2026-05-07 11:26:33,346 - INFO - Attempting to login...
+2026-05-07 11:26:56,218 - ERROR - Error occurred: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff74112a8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff74112a950+14eb0]
+	chromedriver!(No symbol) [0x7ff740e9d6ed]
+	chromedriver!(No symbol) [0x7ff740ef6cfe]
+	chromedriver!(No symbol) [0x7ff740ef700c]
+	chromedriver!(No symbol) [0x7ff740f47cb7]
+	chromedriver!(No symbol) [0x7ff740f4483b]
+	chromedriver!(No symbol) [0x7ff740ee90e8]
+	chromedriver!(No symbol) [0x7ff740ee9fc3]
+	chromedriver!GetHandleVerifier [0x7ff741440149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff74143a715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff74145c012+346572]
+	chromedriver!GetHandleVerifier [0x7ff741147cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff74115087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff7411340e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff741134296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff741118737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffba461e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffba546c3fc+2c]
+
+2026-05-07 11:26:59,105 - INFO - Browser closed.
+2026-05-07 11:27:21,729 - INFO - IESR Portal Automation Started
+2026-05-07 11:27:23,229 - INFO - Attempting to login...
+2026-05-07 11:27:45,268 - ERROR - Error occurred: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff74112a8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff74112a950+14eb0]
+	chromedriver!(No symbol) [0x7ff740e9d6ed]
+	chromedriver!(No symbol) [0x7ff740ef6cfe]
+	chromedriver!(No symbol) [0x7ff740ef700c]
+	chromedriver!(No symbol) [0x7ff740f47cb7]
+	chromedriver!(No symbol) [0x7ff740f4483b]
+	chromedriver!(No symbol) [0x7ff740ee90e8]
+	chromedriver!(No symbol) [0x7ff740ee9fc3]
+	chromedriver!GetHandleVerifier [0x7ff741440149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff74143a715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff74145c012+346572]
+	chromedriver!GetHandleVerifier [0x7ff741147cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff74115087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff7411340e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff741134296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff741118737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffba461e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffba546c3fc+2c]
+
+2026-05-07 11:27:48,322 - INFO - Browser closed.
+2026-05-07 11:34:53,285 - INFO - IESR Portal Automation Started
+2026-05-07 11:34:54,770 - INFO - Attempting to login...
+2026-05-07 11:35:17,017 - ERROR - Error occurred: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff74112a8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff74112a950+14eb0]
+	chromedriver!(No symbol) [0x7ff740e9d6ed]
+	chromedriver!(No symbol) [0x7ff740ef6cfe]
+	chromedriver!(No symbol) [0x7ff740ef700c]
+	chromedriver!(No symbol) [0x7ff740f47cb7]
+	chromedriver!(No symbol) [0x7ff740f4483b]
+	chromedriver!(No symbol) [0x7ff740ee90e8]
+	chromedriver!(No symbol) [0x7ff740ee9fc3]
+	chromedriver!GetHandleVerifier [0x7ff741440149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff74143a715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff74145c012+346572]
+	chromedriver!GetHandleVerifier [0x7ff741147cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff74115087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff7411340e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff741134296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff741118737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffba461e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffba546c3fc+2c]
+
+2026-05-07 11:35:19,632 - INFO - Browser closed.
+2026-05-07 12:11:13,199 - INFO - Starting IESR Full Flow Automation
+2026-05-07 12:11:26,304 - INFO - Successfully reached Applicant Dashboard
+2026-05-07 12:11:41,546 - ERROR - Error: Message: 
+
+2026-05-07 12:14:06,605 - INFO - Starting IESR Full Flow Automation
+2026-05-07 12:14:14,459 - INFO - Successfully reached Applicant Dashboard
+2026-05-07 12:14:29,914 - ERROR - Error: Message: 
+
+2026-05-07 12:19:35,476 - INFO - Starting IESR Full Flow Automation
+2026-05-07 12:19:43,815 - INFO - Successfully reached Applicant Dashboard
+2026-05-07 12:19:59,077 - ERROR - Error: Message: 
+
+2026-05-07 12:34:02,822 - INFO - 🚀 Starting IESR Application Automation
+2026-05-07 12:34:11,267 - INFO - ✅ On Applicant Dashboard
+2026-05-07 12:34:32,139 - ERROR - ❌ Error: Message: invalid element state
+  (Session info: chrome=147.0.7727.139)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff74112a8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff74112a950+14eb0]
+	chromedriver!(No symbol) [0x7ff740e9d4d6]
+	chromedriver!(No symbol) [0x7ff740eed6a2]
+	chromedriver!(No symbol) [0x7ff740f2002a]
+	chromedriver!(No symbol) [0x7ff740eeaa46]
+	chromedriver!(No symbol) [0x7ff740f4483b]
+	chromedriver!(No symbol) [0x7ff740ee90e8]
+	chromedriver!(No symbol) [0x7ff740ee9fc3]
+	chromedriver!GetHandleVerifier [0x7ff741440149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff74143a715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff74145c012+346572]
+	chromedriver!GetHandleVerifier [0x7ff741147cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff74115087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff7411340e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff741134296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff741118737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffba461e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffba546c3fc+2c]
+
+2026-05-07 12:34:53,346 - INFO - 🚀 Starting IESR Application Automation
+2026-05-07 12:35:11,662 - INFO - ✅ On Applicant Dashboard
+2026-05-07 12:35:33,040 - ERROR - ❌ Error: Message: invalid element state
+  (Session info: chrome=147.0.7727.139)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff74112a8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff74112a950+14eb0]
+	chromedriver!(No symbol) [0x7ff740e9d4d6]
+	chromedriver!(No symbol) [0x7ff740eed6a2]
+	chromedriver!(No symbol) [0x7ff740f2002a]
+	chromedriver!(No symbol) [0x7ff740eeaa46]
+	chromedriver!(No symbol) [0x7ff740f4483b]
+	chromedriver!(No symbol) [0x7ff740ee90e8]
+	chromedriver!(No symbol) [0x7ff740ee9fc3]
+	chromedriver!GetHandleVerifier [0x7ff741440149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff74143a715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff74145c012+346572]
+	chromedriver!GetHandleVerifier [0x7ff741147cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff74115087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff7411340e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff741134296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff741118737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffba461e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffba546c3fc+2c]
+
+2026-05-07 12:44:13,775 - INFO - 🚀 Starting IESR Application Automation
+2026-05-07 12:44:22,429 - INFO - ✅ On Applicant Dashboard
+2026-05-07 12:47:34,238 - INFO - 🚀 Starting IESR Application Automation
+2026-05-07 12:47:43,253 - INFO - ✅ On Applicant Dashboard
+2026-05-07 12:49:09,908 - ERROR - ❌ Error: Message: element click intercepted: Element <button type="button" id="nextBtn" class="btn btn-primary" onclick="nextStep()" style="display: inline-block;">...</button> is not clickable at point (1457, 643). Other element would receive the click: <div class="swal2-container swal2-center swal2-backdrop-show" data-swal2-theme="light" style="overflow-y: auto;">...</div>
+  (Session info: chrome=147.0.7727.139)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff74112a8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff74112a950+14eb0]
+	chromedriver!(No symbol) [0x7ff740e9d6ed]
+	chromedriver!(No symbol) [0x7ff740eff245]
+	chromedriver!(No symbol) [0x7ff740efc95a]
+	chromedriver!(No symbol) [0x7ff740ef97e5]
+	chromedriver!(No symbol) [0x7ff740ef8697]
+	chromedriver!(No symbol) [0x7ff740eeb1c6]
+	chromedriver!(No symbol) [0x7ff740f2002a]
+	chromedriver!(No symbol) [0x7ff740eeaa46]
+	chromedriver!(No symbol) [0x7ff740f4483b]
+	chromedriver!(No symbol) [0x7ff740ee90e8]
+	chromedriver!(No symbol) [0x7ff740ee9fc3]
+	chromedriver!GetHandleVerifier [0x7ff741440149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff74143a715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff74145c012+346572]
+	chromedriver!GetHandleVerifier [0x7ff741147cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff74115087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff7411340e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff741134296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff741118737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffba461e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffba546c3fc+2c]
+
+2026-05-07 12:51:09,245 - INFO - Starting IESR Application Automation
+2026-05-07 12:51:13,999 - INFO - Successfully on Applicant Dashboard
+2026-05-07 12:51:50,935 - ERROR - Error: Message: element click intercepted: Element <button type="button" id="nextBtn" class="btn btn-primary" onclick="nextStep()" style="display: inline-block;">...</button> is not clickable at point (703, 477). Other element would receive the click: <a b-1flpoxomvq="" href="https://www.agilebiz.co.ke/">...</a>
+  (Session info: chrome=147.0.7727.139)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff74112a8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff74112a950+14eb0]
+	chromedriver!(No symbol) [0x7ff740e9d6ed]
+	chromedriver!(No symbol) [0x7ff740eff245]
+	chromedriver!(No symbol) [0x7ff740efc95a]
+	chromedriver!(No symbol) [0x7ff740ef97e5]
+	chromedriver!(No symbol) [0x7ff740ef8697]
+	chromedriver!(No symbol) [0x7ff740eeb1c6]
+	chromedriver!(No symbol) [0x7ff740f2002a]
+	chromedriver!(No symbol) [0x7ff740eeaa46]
+	chromedriver!(No symbol) [0x7ff740f4483b]
+	chromedriver!(No symbol) [0x7ff740ee90e8]
+	chromedriver!(No symbol) [0x7ff740ee9fc3]
+	chromedriver!GetHandleVerifier [0x7ff741440149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff74143a715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff74145c012+346572]
+	chromedriver!GetHandleVerifier [0x7ff741147cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff74115087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff7411340e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff741134296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff741118737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffba461e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffba546c3fc+2c]
+
+2026-05-07 12:53:09,460 - INFO - Starting IESR Application Automation
+2026-05-07 12:53:16,469 - INFO - Successfully on Applicant Dashboard
+2026-05-07 12:54:00,439 - ERROR - Error: Message: element click intercepted: Element <button type="button" id="nextBtn" class="btn btn-primary" onclick="nextStep()" style="display: inline-block;">...</button> is not clickable at point (1457, 758). Other element would receive the click: <footer b-1flpoxomvq="" class="main-footer" style="position: fixed;z-index: 20000;bottom: 0px;width: 100%;">...</footer>
+  (Session info: chrome=147.0.7727.139)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff74112a8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff74112a950+14eb0]
+	chromedriver!(No symbol) [0x7ff740e9d6ed]
+	chromedriver!(No symbol) [0x7ff740eff245]
+	chromedriver!(No symbol) [0x7ff740efc95a]
+	chromedriver!(No symbol) [0x7ff740ef97e5]
+	chromedriver!(No symbol) [0x7ff740ef8697]
+	chromedriver!(No symbol) [0x7ff740eeb1c6]
+	chromedriver!(No symbol) [0x7ff740f2002a]
+	chromedriver!(No symbol) [0x7ff740eeaa46]
+	chromedriver!(No symbol) [0x7ff740f4483b]
+	chromedriver!(No symbol) [0x7ff740ee90e8]
+	chromedriver!(No symbol) [0x7ff740ee9fc3]
+	chromedriver!GetHandleVerifier [0x7ff741440149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff74143a715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff74145c012+346572]
+	chromedriver!GetHandleVerifier [0x7ff741147cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff74115087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff7411340e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff741134296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff741118737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffba461e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffba546c3fc+2c]
+
+2026-05-07 16:54:28,620 - INFO - Starting IESR Application Automation
+2026-05-07 16:54:42,672 - INFO - Successfully on Applicant Dashboard
